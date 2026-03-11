@@ -52,9 +52,10 @@ Injection par constructeur  remplace `@Autowired` .
 | EXPIRABLE | Expiré | sendExpirationNotification, available = 0 |
 | EXPIRABLE | Pas expiré mais stock = 0 | sendExpirationNotification, available = 0 |
 
-
 ---
 
 ### Tests d'intégration (6 cas)
  Fix :  Mise à jour pour utiliser l'enum `ProductType`. Ajout de tests end-to-end via MockMvc couvrant les 3 types. Assertions précises sur l'état du produit après traitement.
+
+<img width="1791" height="292" alt="image" src="https://github.com/user-attachments/assets/1151a114-4fd3-4e97-9566-ef12f74723e8" />
 
